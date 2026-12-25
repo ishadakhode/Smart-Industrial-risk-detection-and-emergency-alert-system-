@@ -18,7 +18,7 @@ U0LCR=0x03;
 } 
 #define THRE ((U0LSR>>5)&1) 
 void uart0_tx(unsigned char data) 
-{ 
+{
 U0THR=data; 
 while(THRE==0); 
 } 
